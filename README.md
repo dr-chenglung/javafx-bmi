@@ -2,7 +2,7 @@
 
 這是 JavaFX 視窗程式的教學範例：從最簡單的 BMI 計算視窗開始，一步一步加上類別、CSS 美化、圖片，最後做成一個有功能表與對話框的「健康體重評估系統」。
 
-每個版本都是一支可以單獨執行的程式，建議照版本順序閱讀與執行。
+每個版本都是一支獨立的程式，建議照版本順序閱讀與執行（執行方式見下方「怎麼執行」）。
 
 ## 執行環境
 
@@ -37,27 +37,23 @@
 
 ## 怎麼執行
 
-### 方法一：在 NetBeans 執行單一程式（最簡單）
-
-1. 用 NetBeans 開啟這個資料夾（File → Open Project）。
-2. 在左邊的專案樹找到想執行的程式，例如 `AppBMI3.java`。
-3. 在檔案上按右鍵，選 **Run File**。
-
-### 方法二：用 Maven 執行
-
-`pom.xml` 裡的 `mainClass` 決定 `mvn javafx:run` 要執行哪一支程式，目前設定的是版本一：
+這個專案一次只能執行一支程式，執行哪一支由 `pom.xml` 裡的 `mainClass` 決定。目前設定的是版本一：
 
 ```xml
 <mainClass>mis.javafxbmi.AppBMI</mainClass>
 ```
 
-要執行其他版本時，把 `AppBMI` 改成 `AppBMI2`、`AppBMI3` 或 `AppBMI4`，再執行：
+1. 用 NetBeans 開啟這個資料夾（File → Open Project）。
+2. 打開 `pom.xml`，把 `mainClass` 改成要執行的程式，格式是「套件名稱.類別名稱」。例如要執行版本三，就改成 `mis.javafxbmi.AppBMI3`。
+3. 存檔後，按上方工具列的綠色執行鈕（Run Project）。
+
+注意：不要對程式檔按右鍵選 Run File。JavaFX 程式要透過 `pom.xml` 裡的 javafx-maven-plugin 執行，Run File 不會經過它，會出現找不到 JavaFX 的錯誤。
+
+不用 NetBeans 的話，也可以在專案資料夾用 Maven 指令執行，一樣是執行 `mainClass` 指定的程式：
 
 ```bash
 mvn clean javafx:run
 ```
-
-在 NetBeans 按上方的綠色執行鈕（Run Project），效果也一樣。
 
 ## 專案結構
 
