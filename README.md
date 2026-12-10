@@ -37,7 +37,11 @@
 
 ## 怎麼執行
 
-這個專案一次只能執行一支程式，執行哪一支由 `pom.xml` 裡的 `mainClass` 決定。目前設定的是版本一：
+用 NetBeans 和用 VS Code 的執行方式不一樣，請看自己用的工具。
+
+### 用 NetBeans：改 mainClass，再執行整個專案
+
+NetBeans 一次只能執行一支程式，執行哪一支由 `pom.xml` 裡的 `mainClass` 決定。目前設定的是版本一：
 
 ```xml
 <mainClass>mis.javafxbmi.AppBMI</mainClass>
@@ -49,7 +53,17 @@
 
 注意：不要對程式檔按右鍵選 Run File。JavaFX 程式要透過 `pom.xml` 裡的 javafx-maven-plugin 執行，Run File 不會經過它，會出現找不到 JavaFX 的錯誤。
 
-不用 NetBeans 的話，也可以在專案資料夾用 Maven 指令執行，一樣是執行 `mainClass` 指定的程式：
+### 用 VS Code：直接執行單一程式
+
+VS Code 不用改 `mainClass`，想執行哪一支程式就直接執行它。
+
+1. 先安裝擴充套件 **Extension Pack for Java**（微軟出的 Java 擴充套件組合）。
+2. 用 VS Code 開啟這個資料夾（File → Open Folder），等右下角的 Java 專案載入完成。第一次開啟會下載 JavaFX，需要一點時間。
+3. 打開想執行的程式，例如 `AppBMI3.java`，按 `main` 方法上方出現的 **Run**。
+
+### 用 Maven 指令
+
+不用 IDE 的話，也可以在專案資料夾用 Maven 指令執行。這個方法跟 NetBeans 一樣，執行的是 `mainClass` 指定的程式：
 
 ```bash
 mvn clean javafx:run
