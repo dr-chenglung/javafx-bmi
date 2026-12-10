@@ -1,0 +1,13 @@
+# Maven 編譯產生的檔案
+target/
+
+# IDE 設定
+.idea/
+*.iml
+.vscode/
+nbproject/private/
+
+# 作業系統產生的檔案
+desktop.ini
+Thumbs.db
+.DS_Store
