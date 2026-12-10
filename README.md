@@ -4,6 +4,16 @@
 
 每個版本都是一支獨立的程式，建議照版本順序閱讀與執行（執行方式見下方「怎麼執行」）。
 
+## 執行畫面
+
+**版本四：健康體重評估系統**：輸入性別、身高、體重、腰圍和飲食習慣，算出 BMI、健康體重範圍與飲食建議。
+
+<img src="docs/screenshots/v4.png" alt="版本四：健康體重評估系統" width="720">
+
+| 版本一：最簡單的 BMI 視窗 | 版本三：加上 CSS 與 BMI 圖片 |
+|:---:|:---:|
+| <img src="docs/screenshots/v1.png" alt="版本一" width="350"> | <img src="docs/screenshots/v3.png" alt="版本三" width="300"> |
+
 ## 執行環境
 
 - **JDK 11 以上**：JDK（Java Development Kit）是編譯和執行 Java 程式需要的工具。
